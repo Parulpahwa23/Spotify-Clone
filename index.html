@@ -22,17 +22,13 @@
       <div class="nav">
         <div class="nav-option">
 
-
           <div class="home">
             <i class="fa-solid fa-house"></i>
-            <a href="">Home</a>
-
-
+            <a href="#">Home</a>
           </div>
           <div class="Search">
             <i class="fa-solid fa-magnifying-glass"></i>
-            <a href="">search</a>
-
+            <a href="#">Search</a>
           </div>
         </div>
 
@@ -90,73 +86,60 @@
           <div class="card">
             <img src="./assets/card1img.jpeg" class="card-img">
             <p class="card-title">Top 50 - Global</p>
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
         </div>
+
         <h2>Trending now near you</h2>
         <div class="cards-container">
           <div class="card">
             <img src="./assets/card2img.jpeg" class="card-img">
             <p class="card-title">Top 50 - Global</p>
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
           <div class="card">
             <img src="./assets/card3img.jpeg" class="card-img">
             <p class="card-title">Top 50 - Global</p>
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
-
-          <div class="cards-container">
-            <div class="card">
-              <img src="./assets/card4img.jpeg" class="card-img">
-              <p class="card-title">Top 50 - Global</p>
-              <p class="class-info">Your daily updates of the mostly played tracks</p>
-            </div>
-
-            <div class="cards-container">
-              <div class="card">
-                <img src="./assets/card3img.jpeg" class="card-img">
-                <p class="card-title">Top 50 - Global</p>
-                <p class="class-info">Your daily updates of the mostly played tracks</p>
-              </div>
-              <div class="cards-container">
-                <div class="card">
-                  <img src="./assets/card4img.jpeg" class="card-img">
-                  <p class="card-title">Top 50 - Global</p>
-                  <p class="class-info">Your daily updates of the mostly played tracks</p>
-                </div>
-                <div class="cards-container">
-                  <div class="card">
-                    <img src="./assets/card5img.jpeg" class="card-img">
-                    <p class="card-title">Top 50 - Global</p>
-                    <p class="class-info">Your daily updates of the mostly played tracks</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="card">
+            <img src="./assets/card4img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
+          </div>
+          <div class="card">
+            <img src="./assets/card3img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
+          </div>
+          <div class="card">
+            <img src="./assets/card4img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
+          </div>
+          <div class="card">
+            <img src="./assets/card5img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
         </div>
+
         <h2>Featured Charts</h2>
         <div class="cards-container">
           <div class="card">
             <img src="./assets/card5img.jpeg" class="card-img">
             <p class="card-title">Top 50 - Global</p>
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
-
-
           <div class="card">
             <img src="./assets/card6img.jpeg" class="card-img">
             <p class="card-title">Top songs - India</p>
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
-
-
           <div class="card">
             <img src="./assets/card1img.jpeg" class="card-img">
             <p class="card-title">Top 50 - Global</p>
-
-            <p class="class-info">Your daily updates of the mostly played tracks</p>
+            <p class="card-info">Your daily updates of the mostly played tracks</p>
           </div>
         </div>
         <div class="footer">
@@ -167,15 +150,21 @@
   </div>
 
   <div class="music-player">
-    <div class="album"></div>
+    <div class="album">
+      <img src="./assets/card1img.jpeg" class="album-cover">
+      <div class="album-info">
+        <p class="album-title">Daylight</p>
+        <p class="album-artist">David Kushner</p>
+      </div>
+      <i class="fa-regular fa-heart album-icon"></i>
+    </div>
     <div class="player">
       <div class="player-control">
-        <img src="assets/player_icon1.png" class="player-control icon">
-        <img src="assets/player_icon2.png" class="player-control icon">
-        <img src="assets/player_icon3.png" class="player-control icon" style="opacity: 1;height: 2rem">
-        
-        <img src="assets/player_icon4.png" class="player-control icon">
-        <img src="assets/player_icon5.png" class="player-control icon">
+        <img src="assets/player_icon1.png" class="player-control-icon">
+        <img src="assets/player_icon2.png" class="player-control-icon">
+        <img src="assets/player_icon3.png" class="player-control-icon play-button" style="opacity: 1; height: 2rem">
+        <img src="assets/player_icon4.png" class="player-control-icon">
+        <img src="assets/player_icon5.png" class="player-control-icon">
       </div>
       <div class="playback-bar">
         <span class="curr-time">00:00</span>
@@ -183,10 +172,13 @@
         <span class="tot-time">3:33</span>
       </div>
     </div>
-
-     
-    
-    <div class="controls"></div>
+    <div class="controls">
+      <i class="fa-solid fa-microphone-lines control-icon"></i>
+      <i class="fa-solid fa-bars control-icon"></i>
+      <i class="fa-solid fa-computer control-icon"></i>
+      <i class="fa-solid fa-volume-high control-icon"></i>
+      <input type="range" min="0" max="100" class="volume-bar" step="1">
+    </div>
   </div>
 </body>
 
